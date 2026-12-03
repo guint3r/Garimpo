@@ -1,0 +1,19 @@
+# Arquivos dos HDs nunca entram no repositório
+amostras/
+copias/
+*.iso
+*.img
+*.dmg
+*.zip
+*.rar
+*.7z
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
